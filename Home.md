@@ -1,4 +1,5 @@
-# NoBullying Wiki
+![NoBullying Banner](https://lapislabs.dev/images/nobulwiki.png)
+
 
 Welcome to the NoBullying plugin wiki! This plugin helps manage mob targeting on your Minecraft server by limiting how many mobs can target a player simultaneously.
 
