@@ -5,7 +5,7 @@ Welcome to the NoBullying plugin wiki! This plugin helps manage mob targeting on
 ## Quick Navigation
 
 - [Installation](/KoopaCode/NoBullying/wiki/Installation)
-- [Configuration](Configuration)
+- [Configuration](#Configuration)
 - [Commands and Permissions](Commands-and-Permissions)
 - [FAQ](FAQ)
 - [Support](Support)
