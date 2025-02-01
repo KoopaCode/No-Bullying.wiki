@@ -4,7 +4,7 @@ Welcome to the NoBullying plugin wiki! This plugin helps manage mob targeting on
 
 ## Quick Navigation
 
-- [Installation](Installation)
+- [Installation](/Installation)
 - [Configuration](Configuration)
 - [Commands and Permissions](Commands-and-Permissions)
 - [FAQ](FAQ)
